@@ -1,0 +1,8 @@
+# Lightweight test/lint dependencies. The test suite runs fully offline:
+# provider SDKs (openai, chromadb, streamlit, ...) are imported lazily and
+# are not needed here.
+pydantic>=2.6,<3
+PyYAML>=6.0,<7
+python-dotenv>=1.0,<2
+pytest>=8.0,<9
+ruff>=0.5,<1

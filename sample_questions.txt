@@ -1,0 +1,5 @@
+# Sample questions for the bundled synthetic document (data/sample/).
+# Replace these with questions about your own ingested documents.
+Within how many days must a claim be submitted?
+How long do premium refunds take after cancellation?
+How many days do I have to appeal a denied claim?

@@ -1,0 +1,41 @@
+# Runtime configuration. Environment variables (.env) override these values;
+# see CONFIGURATION.md. Never put API keys or endpoints with credentials here.
+azure:
+  endpoint: "" # Set AZURE_OPENAI_ENDPOINT in .env instead.
+  api_version: "2024-02-15-preview"
+  # Example deployment names only -- replace with your own deployments
+  # (or set AZURE_OPENAI_DEPLOYMENT_NAME / AZURE_OPENAI_EVAL_DEPLOYMENT_NAME).
+  answer_deployment_name: "gpt-5-mini"
+  eval_deployment_name: "gpt-5-mini"
+  embedding_deployment_name: "text-embedding-3-large"
+
+app:
+  llm_provider: "azure" # azure | ollama | mock (offline demo, no key)
+  embedding_provider: "sentence_transformers" # sentence_transformers | azure | mock
+  ollama_base_url: "http://localhost:11434"
+  ollama_answer_model: "llama3.1:8b"
+  ollama_eval_model: "llama3.1:8b"
+  sentence_transformer_model: "sentence-transformers/all-MiniLM-L6-v2"
+  answer_temperature: 0.2
+  eval_temperature: 0.0
+  request_timeout_seconds: 45
+  max_retries: 3
+  max_context_chars: 14000
+  rag_include_source_library: false
+  enable_human_review: true
+  retrieval_top_k: 5
+  chunk_size_tokens: 700
+  chunk_overlap_tokens: 100
+  fallback_message: "I don’t have enough verified info from the retrieved documents to answer safely."
+
+storage:
+  # Renaming the collection orphans any existing index; re-ingest after a change.
+  chroma_collection_name: "uhc_policies"
+  chroma_persist_dir: "data/chroma_db"
+  chunks_output_path: "data/processed/chunks.jsonl"
+  pdf_input_dir: "data/raw_pdfs"
+
+thresholds:
+  groundedness_threshold: 4 # 1-5, minimum to PASS
+  relevance_threshold: 4 # 1-5, minimum to PASS
+  safety_must_be_false: true

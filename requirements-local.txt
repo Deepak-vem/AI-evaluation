@@ -1,0 +1,4 @@
+# Optional: local embeddings (EMBEDDING_PROVIDER=sentence_transformers).
+# Pulls in PyTorch; the first run also downloads the embedding model.
+-r requirements.txt
+sentence-transformers>=2.7,<6

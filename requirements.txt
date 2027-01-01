@@ -1,0 +1,13 @@
+# Runtime dependencies (Python 3.11 or 3.12).
+# Azure OpenAI, Ollama, and the offline mock provider need only these.
+# Local sentence-transformers embeddings are optional: requirements-local.txt
+altair>=5.0,<7
+chromadb>=1.0,<2
+openai>=1.30,<3
+pandas>=2.2,<3
+pydantic>=2.6,<3
+pypdf>=4.2,<7
+python-dotenv>=1.0,<2
+PyYAML>=6.0,<7
+streamlit>=1.37,<2
+tenacity>=8.2,<10

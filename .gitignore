@@ -1,0 +1,40 @@
+# Secrets / local environment (never commit real values)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+
+# Local runtime data: source documents, vector index, chunks, run logs.
+# Only the .gitkeep placeholders (and data/sample/) are tracked.
+data/raw_pdfs/*
+!data/raw_pdfs/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/chroma_db/*
+!data/chroma_db/.gitkeep
+storage/results/*
+!storage/results/.gitkeep
+storage/review_queue/*
+!storage/review_queue/.gitkeep
+
+# Logs / OS / editors
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
