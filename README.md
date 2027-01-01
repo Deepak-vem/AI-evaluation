@@ -137,7 +137,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for module-level detail.
 **macOS / Linux**
 
 ```bash
-git clone <your-fork-or-clone-url> AI-evaluation
+git clone https://github.com/Deepak-vem/AI-evaluation.git
 cd AI-evaluation
 python3.12 -m venv .venv
 source .venv/bin/activate
@@ -147,7 +147,7 @@ python -m pip install --upgrade pip
 **Windows (PowerShell)**
 
 ```powershell
-git clone <your-fork-or-clone-url> AI-evaluation
+git clone https://github.com/Deepak-vem/AI-evaluation.git
 cd AI-evaluation
 py -3.12 -m venv .venv
 .venv\Scripts\Activate.ps1
